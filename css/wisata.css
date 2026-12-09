@@ -1,0 +1,297 @@
+/* =====================================================
+   CSS LAYOUT APLIKASI
+   ===================================================== */
+
+
+/* =====================================================
+   1. VARIABEL CSS
+   ===================================================== */
+:root {
+    --sidebar-width: 225px;
+    --sidebar-color: #0B193B;
+    --sidebar-muted: #AFC0E0;
+    --page-bg: #f8f9fc;
+}
+
+
+/* Mengatur ukuran semua elemen */
+* {
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   2. TAMPILAN DASAR HALAMAN
+   ===================================================== */
+body {
+    margin: 0;
+    background: var(--page-bg);
+    color: #212529;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   3. SIDEBAR / MENU SAMPING
+   ===================================================== */
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: var(--sidebar-width);
+    min-height: 100vh;
+    overflow-y: auto;
+    background: var(--sidebar-color);
+    color: #fff;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Identitas aplikasi */
+.sidebar-brand {
+    min-height: 70px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+.sidebar-brand:hover,
+.sidebar-link:hover {
+    color: #fff;
+}
+
+
+/* Ikon identitas sidebar */
+.sidebar-brand-icon {
+    font-size: 23px;
+    color: #8EAFF0;
+}
+
+
+/* Judul kelompok menu */
+.sidebar-heading {
+    padding: 18px 16px 7px;
+    color: var(--sidebar-muted);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+}
+
+
+/* Link menu */
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 10px 16px;
+    color: #D9E4F7;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+
+/* Posisi ikon menu */
+.sidebar-link i {
+    width: 16px;
+    text-align: center;
+}
+
+
+/* Efek hover */
+.sidebar-link:hover {
+    background: rgba(255, 255, 255, .10);
+}
+
+
+/* Menu aktif */
+.sidebar-link.active {
+    color: #fff;
+    font-weight: 700;
+    background: rgba(255, 255, 255, .15);
+}
+
+
+/* Bagian bawah sidebar */
+.sidebar-bottom {
+    margin-top: auto;
+    padding: 16px 0 12px;
+    border-top: 1px solid rgba(255, 255, 255, .14);
+}
+
+
+/* =====================================================
+   4. AREA KONTEN UTAMA
+   ===================================================== */
+.main-area {
+    min-height: 100vh;
+    margin-left: var(--sidebar-width);
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Navbar */
+.topbar {
+    min-height: 60px;
+    padding: 0 24px;
+    box-shadow: 0 .15rem 1.2rem rgba(0, 0, 0, .08);
+    z-index: 10;
+}
+
+
+/* Judul navbar */
+.topbar-title {
+    color: #495057;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* Area konten */
+.content-area {
+    flex: 1;
+    padding: 24px;
+}
+
+
+/* Footer */
+.footer {
+    padding: 16px 24px;
+    color: #858796;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   5. KARTU DASHBOARD
+   ===================================================== */
+.dashboard-card {
+    border: 0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.dashboard-card .card-body {
+    padding: 20px;
+}
+
+.dashboard-card .card-footer {
+    background: rgba(0, 0, 0, .08);
+    border: 0;
+}
+
+.dashboard-card .card-footer:hover {
+    background: rgba(0, 0, 0, .16);
+}
+
+.dashboard-icon {
+    opacity: .45;
+}
+
+
+/* =====================================================
+   6. KARTU DAN JUDUL HALAMAN KONTEN
+   ===================================================== */
+.content-area .card {
+    border-color: #e3e6f0;
+    border-radius: 4px;
+}
+
+.content-area .card-header {
+    background: #f8f9fc;
+    font-weight: 600;
+}
+
+.content-area h1 {
+    color: #343a40;
+}
+
+
+/* =====================================================
+   7. HALAMAN LOGIN
+   ===================================================== */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: #f8f9fc;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid #e3e6f0;
+    border-radius: 6px;
+    box-shadow: 0 .3rem 1.5rem rgba(0, 0, 0, .10);
+}
+
+.login-logo {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e9f2ff;
+    color: #0d6efd;
+    font-size: 28px;
+}
+
+.login-box h2 {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.login-box .subtitle {
+    text-align: center;
+    color: #6c757d;
+    margin-bottom: 24px;
+}
+
+
+/* =====================================================
+   8. RESPONSIVE / TAMPILAN HP
+   ===================================================== */
+@media (max-width: 767.98px) {
+
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform .2s ease;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .main-area {
+        margin-left: 0;
+    }
+
+    .content-area {
+        padding: 16px;
+    }
+
+    .topbar {
+        padding: 0 16px;
+    }
+}
